@@ -25,21 +25,22 @@ a{color:inherit;text-decoration:none}a:focus-visible{outline:1px solid var(--ivo
 .stage::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%, rgba(38,27,16,.30) 0%, rgba(38,27,16,.10) 42%, rgba(38,27,16,0) 70%),linear-gradient(to bottom, rgba(30,22,14,.12) 0%, rgba(30,22,14,0) 30%, rgba(30,22,14,0) 65%, rgba(30,22,14,.38) 100%)}
 .ui{position:fixed;inset:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto minmax(min-content, 1fr);padding:max(1.4rem, env(safe-area-inset-top)) clamp(1.2rem, 4vw, 3rem) max(1.2rem, env(safe-area-inset-bottom))}
 .center{grid-row:2;display:flex;flex-direction:column;align-items:center;text-align:center}
-.mark{margin:0;color:rgba(251,248,243,.8);font-weight:400;font-size:clamp(2.4rem, 8vw, 6rem);letter-spacing:.32em;margin-right:-.32em;line-height:1;text-shadow:0 1px 30px rgba(40,28,16,.25);animation:fade 2.4s ease-out both}
-.ar{display:block;width:clamp(5rem, 14vw, 10.5rem);height:auto;margin-top:clamp(.8rem, 2vw, 1.4rem);opacity:.74;filter:drop-shadow(0 1px 18px rgba(40,28,16,.25));animation:fade 2.4s ease-out .4s both}
-.prose{grid-row:3;align-self:end;justify-self:center;position:relative;width:min(30rem, calc(100% - clamp(3rem, 26vw, 20rem)));margin-top:clamp(1.2rem, 3vh, 3rem);margin-bottom:clamp(2.6rem, 6.5vh, 3.8rem);display:grid;grid-template-columns:1fr 1fr;align-items:stretch;column-gap:clamp(2.6rem, 6vw, 4.6rem);opacity:.5;text-shadow:0 1px 10px rgba(40,28,16,.25);animation:soft 3.4s ease-out 1s both;touch-action:manipulation}
+.mark{margin:0;color:rgba(251,248,243,.42);font-weight:400;font-size:clamp(1.7rem, 5.4vw, 4rem);letter-spacing:.48em;margin-right:-.48em;line-height:1;text-shadow:0 1px 30px rgba(40,28,16,.25);animation:fade 2.4s ease-out both}
+.ar{display:block;width:clamp(5rem, 14vw, 10.5rem);height:auto;margin-top:clamp(.8rem, 2vw, 1.4rem);filter:opacity(.42) drop-shadow(0 1px 18px rgba(40,28,16,.25));animation:fade 2.4s ease-out .4s both}
+.prose{grid-row:3;align-self:end;justify-self:center;position:relative;width:min(33.6rem, calc(100% - clamp(3rem, 26vw, 20rem)));margin-top:clamp(1.2rem, 3vh, 3rem);margin-bottom:clamp(2.6rem, 6.5vh, 3.8rem);display:grid;grid-template-columns:1fr 1fr;align-items:stretch;column-gap:clamp(2.6rem, 6vw, 4.6rem);opacity:.5;text-shadow:0 1px 10px rgba(40,28,16,.25);animation:soft 3.4s ease-out 1s both;touch-action:manipulation}
 .prose::before{content:"";position:absolute;left:50%;top:.2rem;bottom:.2rem;width:1px;background:currentColor;opacity:.4}
-.blk{min-width:0;display:flex;flex-direction:column;font-size:clamp(.42rem, .58vw, .5rem);line-height:1.55;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.blk{min-width:0;display:flex;flex-direction:column;font-size:clamp(.47rem, .65vw, .56rem);line-height:1.55;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 
 .blk p{margin:0}
 .kick{display:block;font-size:.86em;letter-spacing:.32em;text-transform:uppercase;margin-bottom:.8em}
 .kick i{font-style:normal;margin-right:.7em;opacity:.75}
 .lede{font-style:italic;font-size:1.16em;line-height:1.35;margin-bottom:.4em !important;text-align:left}
 .en .lede::first-letter{float:left;font-style:normal;font-size:2.9em;line-height:.8;margin:.05em .1em 0 0}
-.ar-t{font-family:var(--arab, "Geeza Pro","Al Nile","Noto Naskh Arabic",serif);line-height:1.55;font-size:clamp(.44rem, .6vw, .52rem)}
+.ar-t{font-family:var(--arab, "Geeza Pro","Al Nile","Noto Naskh Arabic",serif);line-height:1.55;font-size:clamp(.49rem, .67vw, .58rem)}
 .ar-t .kick{letter-spacing:0;font-size:.95em}
-.ar-t .lede{font-style:normal;font-weight:600;text-align:right}
-@media (max-width:640px){.prose{width:calc(100% - 4.4rem);column-gap:2rem;margin-bottom:3.2rem}.blk{font-size:6.2px;line-height:1.5}.ar-t{font-size:6.6px;line-height:1.5}.kick{letter-spacing:.24em}}
+.ar-t .lede{font-style:normal;font-weight:400;text-align:right;font-size:1.6em;line-height:1.35;margin-bottom:.35em !important}
+.ar-t p:not(.lede){line-height:1.72}
+@media (max-width:640px){.prose{width:calc(100% - 4.4rem);column-gap:2rem;margin-bottom:3.2rem}.blk{font-size:6.9px;line-height:1.5}.ar-t{font-size:7.4px;line-height:1.5}.kick{letter-spacing:.24em}}
 footer{position:fixed;left:0;right:0;bottom:max(1rem, env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:flex-end;padding:0 clamp(1.2rem, 4vw, 3rem);font-size:.6rem;letter-spacing:.32em;text-transform:uppercase}
 footer a{opacity:.72;transition:opacity .4s}footer a:hover{opacity:1}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -100,14 +101,14 @@ footer a{opacity:.72;transition:opacity .4s}footer a:hover{opacity:1}
 </div>
 <div class="prose" aria-label="About Layuna">
 <div class="blk en" lang="en">
-<span class="kick"><i>III</i>The Fitting</span>
-<p class="lede">Not a product chosen from a shelf.</p>
-<p>Each surface begins with a conversation and ends with a fitting. Layers of foam are selected zone by zone &ndash; shoulders, waist, legs &ndash; so the spine rests in its natural line and the body is carried rather than pressed. Firmness is adjusted, profiles refined, details revisited until it feels inevitable &ndash; quiet, supportive, entirely your own. A place of rest composed for one person, in one home, under the desert sky. Conceived in Dubai, made to your measure.</p>
+<span class="kick"><i>III</i>The Commitment</span>
+<p class="lede">Not capital placed from a distance.</p>
+<p>Every venture begins with conviction and grows with care. Behind Layuna stand entrepreneurs who invest with love and passion &ndash; in new ideas and in concepts already proven &ndash; and who prepare each step before it is taken. We look first for the value we can add for our partners, so that every commitment of time and capital is given a responsible future. Patient, considered, entirely personal. Ideas composed for the long run, under the desert sky. Conceived in Dubai, built to last.</p>
 </div>
 <div class="blk ar-t" lang="ar" dir="rtl">
-<span class="kick">التهيئة &middot; ٣</span>
-<p class="lede">ليس منتجاً يُختار من رفّ.</p>
-<p>يبدأ كل سطح نوم بحوار وينتهي بتجربة ضبط. تُختار طبقات الإسفنج منطقةً منطقة &ndash; الكتفان والخصر والساقان &ndash; فيستقر العمود الفقري في خطّه الطبيعي ويُحمل الجسد بدل أن يُضغط. تُعدَّل درجة الصلابة وتُراجَع التفاصيل حتى يبدو الأمر حتمياً &ndash; هادئاً وداعماً وملكاً لك وحدك. مكانٌ للراحة صُمّم لشخص واحد، في بيت واحد، تحت سماء الصحراء. صُمّم في دبي، ويُصنع على قياسك.</p>
+<span class="kick">الالتزام &middot; ٣</span>
+<p class="lede">ليس رأس مال يُوضع من بعيد.</p>
+<p>يبدأ كل مشروع بقناعة وينمو بعناية. يقف خلف ليونا روّاد أعمال يستثمرون بحبّ وشغف &ndash; في أفكار جديدة وفي مفاهيم قائمة &ndash; ويُعدّون لكل خطوة قبل أن يخطوها. نبحث أولاً عن القيمة التي نضيفها لشركائنا، كي يُمنح كل التزام بالوقت والمال مستقبلاً مسؤولاً. بصبرٍ وتأنٍّ، وبطابعٍ شخصيٍّ تماماً. أفكارٌ صُمّمت للمدى البعيد، تحت سماء الصحراء. وُلدت في دبي، وبُنيت لتدوم.</p>
 </div>
 </div>
 </div>
